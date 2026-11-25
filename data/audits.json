@@ -1,5 +1,66 @@
 [
   {
+    "name": "VF.AT - 2",
+    "type": "Liquidity Manager",
+    "ecosystem": "Solana",
+    "year": 2026,
+    "source": "Private audits",
+    "firm": "Pashov Audit Group"
+  },
+  {
+    "name": "Mobius",
+    "type": "RWA, Yeilding Vault",
+    "ecosystem": "EVM",
+    "year": 2026,
+    "source": "Private audits",
+    "firm": "Hashlock"
+  },
+  {
+    "name": "Instaswap 3rd",
+    "type": "AMM",
+    "ecosystem": "EVM",
+    "year": 2026,
+    "source": "Private audits",
+    "firm": "Hashlock",
+    "findings": { "medium": 1, "low": 3 }
+  },
+  {
+    "name": "Azotto Technology",
+    "type": "RWA",
+    "ecosystem": "EVM",
+    "year": 2026,
+    "source": "Private audits",
+    "firm": "Hashlock",
+    "findings": { "medium": 1, "low": 9 }
+  },
+  {
+    "name": "Virtuals Protocol",
+    "type": "AMM, Uniswap V4 Hooks",
+    "ecosystem": "EVM",
+    "year": 2026,
+    "source": "Private audits",
+    "firm": "Hashlock",
+    "findings": { "medium": 8, "low": 10 }
+  },
+  {
+    "name": "Instaswap 2nd",
+    "type": "AMM",
+    "ecosystem": "EVM",
+    "year": 2026,
+    "source": "Private audits",
+    "firm": "Hashlock",
+    "findings": { "medium": 2, "low": 4 }
+  },
+  {
+    "name": "VF.AT",
+    "type": "Liquidity Manager",
+    "ecosystem": "Solana",
+    "year": 2026,
+    "source": "Private audits",
+    "firm": "Pashov Audit Group",
+    "findings": { "low": 1 }
+  },
+  {
     "name": "Instaswap",
     "type": "AMM",
     "ecosystem": "EVM",
